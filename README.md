@@ -5,7 +5,7 @@
 
 Typed, declarative environment configuration for Python services. Startup fails **once**, with **every** missing or malformed variable listed, and secret values never show up in errors, `repr` or logs.
 
-- Zero dependencies, Python 3.9+, fully typed (`py.typed`, `mypy --strict` clean).
+- Zero dependencies, Python 3.10+, fully typed (`py.typed`, `mypy --strict` clean).
 - Fields: `string`, `integer`, `floating`, `boolean`, `enum`, `url`, `custom(parser)`.
 - Required/optional, defaults, prefixes, per-field env names, cross-field validators.
 - Reads from any mapping you pass in; `os.environ` is only touched by `from_environ()`.

@@ -67,6 +67,7 @@ class EnvContract:
     __env_prefix__: ClassVar[str] = ""
     __env_validators__: ClassVar[tuple[Callable[[Any], Any], ...]] = ()
     __slots__ = ("_values",)
+    _values: dict[str, Any]
 
     def __init_subclass__(cls, prefix: str | None = None, **kwargs: Any) -> None:
         super().__init_subclass__(**kwargs)
